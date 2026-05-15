@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3D Portfolio</title>
+
+  <!-- MODEL VIEWER SCRIPT (needed globally if used) -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      font-family: 'JetBrains Mono', monospace;
+      color: white;
+      padding: 20px;
+      background: url('city.jpg') no-repeat center/cover;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(20px);
+      border-radius: 25px;
+      border: 1px solid rgba(255,255,255,0.2);
+      box-shadow:
+        0 0 40px rgba(255,255,255,0.1),
+        inset 0 0 30px rgba(255,255,255,0.05);
+    }
+
+    /* ABOUT BUTTON */
+    .nav-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 10px 20px;
+      font-family: 'Orbitron';
+      color: white;
+      text-decoration: none;
+      border-radius: 15px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-family: 'Orbitron';
+      font-size: 32px;
+      background: linear-gradient(90deg, #7c3aed, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px;
+      margin-bottom: 40px;
+    }
+
+    .hero img {
+      width: 140px;
+      height: 140px;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    h2.section-title {
+      font-family: 'Orbitron';
+      margin-bottom: 10px;
+    }
+
+    .models {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    /* BIGGER CARDS */
+    .card {
+      padding: 15px;
+      height: 320px; /* 🔥 taller */
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: 0.3s;
+      text-decoration: none;
+      color: white;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(124,58,237,0.6);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px; /* bigger image */
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="about.html" class="nav-btn">About</a>
+
+  <header>
+    <h1>PORTFOLIO</h1>
+  </header>
+
+  <section class="hero glass">
+    <div>
+      <h2>BIO</h2>
+      <p>3D Artist creating stylized and game-ready models</p>
+    </div>
+    <img src="/images/profile.png" />
+  </section>
+
+  <h2 class="section-title">MY MODELS</h2>
+
+  <section class="models">
+
+    <!-- 🔥 CLICKABLE CARD -->
+    <a href="model1.html" class="card glass">
+      <img src="Screenshot 2026-04-02 103118.png" />
+      <h3>MODEL 01</h3>
+      <p>Click to view 3D model</p>
+    </a>
+
+    <div class="card glass">
+      <a href="CAT.png" target="_blank" class="card glass">
+  <img src="CAT.png" />
+  <h3>MODEL 02</h3>
+  <p>Click to view full image</p>
+</a>
+</div>
+
+    <div class="card glass">
+      <a href="SCULPT.png" target="_blank" class="card glass">
+  <img src="SCULPT.png" />
+  <h3>MODEL 03</h3>
+  <p>Click to view full image</p>
+</a>
+</div>
+ <div class="card glass">
+      <a href="freya class pic 2.png" target="_blank" class="card glass">
+  <img src="freya class pic 2.png" />
+  <h3>MODEL 04</h3>
+  <p>Click to view full image</p>
+</a>
+</div>
+ <div class="card glass">
+      <a href="freya class pic 3.png" target="_blank" class="card glass">
+  <img src="freya class pic 3.png" />
+  <h3>MODEL 05</h3>
+  <p>Click to view full image</p>
+</a>
+</div>
+ <div class="card glass">
+      <a href="freya class pic.png" target="_blank" class="card glass">
+  <img src="freya class pic.png" />
+  <h3>MODEL 06</h3>
+  <p>Click to view full image</p>
+</a>
+</div>
+<a href="cat v0001-0500.mkv" target="_blank" class="card glass">
+  <video src="cat v0001-0500.mkv" controls></video>
+  <h3>MODEL 07</h3>
+  <p>Click to view video in full</p>
+</a>
+<a href="zom animation0001-0070.mp4" target="_blank" class="card glass">
+  <video src="zom animation0001-0070.mp4" controls></video>
+  <h3>MODEL 07</h3>
+  <p>Click to view video in full</p>
+</a>
+
+  </section>
+
+  <footer>
+    <p>© 2026 BIO • PORTFOLIO</p>
+    <P>WhatsApp: 09061150474</P>
+    
+  </footer>
+
+</body>
+</html>
